@@ -4,6 +4,7 @@ import Footer from './Components/layouts/Footer'
 import Form from './Components/Form'
 import Hooks from './Components/Hooks'
 import Effect from './Components/Effect'
+import Weather from './Components/Weather'
 
 function App() {
   const [bgColor, setBgColor] = useState('white')
@@ -22,9 +23,10 @@ function App() {
       {/* Inner div constrains content width */}
       <div className="mx-auto max-w-6xl px-4 py-6">
         <Header />
-        <Form />
+        {/* <Form />
         <Effect />
-        <Hooks />
+        <Hooks /> */}
+        <Weather />
         <Footer />
       </div>
     </div>

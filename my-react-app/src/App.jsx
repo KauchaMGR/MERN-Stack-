@@ -1,41 +1,32 @@
 import React, { useState } from 'react'
 import Header from './Components/layouts/Header'
 import Footer from './Components/layouts/Footer'
-import Card from './Components/Card'
-import Button from './Components/Button'
-import Component from './Components/Component'
-import Count from './Components/Count'
 import Form from './Components/Form'
+import Hooks from './Components/Hooks'
+import Effect from './Components/Effect'
 
 function App() {
   const [bgColor, setBgColor] = useState('white')
 
-  const handleClick = () => {
-    alert('  save Button  was clicked!')
-  }
-
-  const deleteClick = () => {
-    alert('  delete Button  was clicked!')
-  }
-
   const changeBg = () => {
-   setBgColor((prev)=>(prev==='white'?'black':'white'))
+    setBgColor((prev) => (prev === 'white' ? 'black' : 'white'))
   }
 
   return (
+    // Outer div handles full-screen background and matching text color
     <div
-      className="min-h-screen w-full max-w-6xl mx-auto px-4 py-6 text-slate-800"
-      style={{ backgroundColor: bgColor }}
+      className={`min-h-screen w-full transition-colors ${
+        bgColor === 'black' ? 'bg-black text-white' : 'bg-white text-slate-800'
+      }`}
     >
-      <Header />
-      {/* <Card name="John Doe" />
-      <Card name="Jane Smith" />
-      <Button label="Save" onClick={handleClick} color="blue" />
-      <Button label="Delete" onClick={deleteClick} color="red" />
-      <Component />
-      <Count mode={changeBg} color={bgColor} /> */}
-      <Form />
-      <Footer />
+      {/* Inner div constrains content width */}
+      <div className="mx-auto max-w-6xl px-4 py-6">
+        <Header />
+        <Form />
+        <Effect />
+        <Hooks />
+        <Footer />
+      </div>
     </div>
   )
 }

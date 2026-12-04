@@ -1,7 +1,12 @@
-import {useRef}from 'react'
+import {useRef, useEffect}from 'react'
 
 function Hooks() {
     const inputRef = useRef(null);
+
+    useEffect(() => {
+        inputRef.current.focus();
+    }, []);
+
   return (
     <div>
       <input ref={inputRef} onChange={() => {

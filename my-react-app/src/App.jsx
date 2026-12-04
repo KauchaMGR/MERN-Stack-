@@ -26,6 +26,7 @@ function App() {
         {/* <Form />
         <Effect />
         <Hooks /> */}
+        <Hooks /> 
         <Weather />
         <Footer />
       </div>

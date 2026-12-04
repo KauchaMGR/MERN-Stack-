@@ -4,7 +4,7 @@ function Hooks() {
     const inputRef = useRef(null);
 
     useEffect(() => {
-        inputRef.current.focus();
+        inputRef.current.value = "Hello, World!";
     }, []);
 
   return (

@@ -5,10 +5,14 @@ import Form from './Components/Form'
 import Hooks from './Components/Hooks'
 import Effect from './Components/Effect'
 import Weather from './Components/Weather'
+import { UserContext } from './Components/UserContext'  
+import Navbar from './Components/Navbar'
+import Profile from './Components/Profile'
+
 
 function App() {
   const [bgColor, setBgColor] = useState('white')
-
+const [user, setUser] = useState({ name: 'John Doe', email: 'john.doe@example.com' }) 
   const changeBg = () => {
     setBgColor((prev) => (prev === 'white' ? 'black' : 'white'))
   }
@@ -22,16 +26,23 @@ function App() {
     >
       {/* Inner div constrains content width */}
       <div className="mx-auto max-w-6xl px-4 py-6">
-        <Header />
+        {/* <Header /> */}
         {/* <Form />
         <Effect />
         <Hooks /> */}
-        <Hooks /> 
+        {/* <Hooks /> 
         <Weather />
-        <Footer />
+        <Footer /> */}
+      <UserContext.Provider value={{ user, setUser }}>
+        <Navbar />
+        <Profile /> 
+      </UserContext.Provider>
       </div>
     </div>
   )
 }
+
+
+     
 
 export default App

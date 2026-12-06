@@ -2,7 +2,7 @@ import React, { useState } from 'react'
 import Header from './Components/layouts/Header'
 import Footer from './Components/layouts/Footer'
 import Form from './Components/Form'
-import Hooks from './Components/Hooks'
+
 import Effect from './Components/Effect'
 import Weather from './Components/Weather'
 import { UserContext } from './Components/UserContext'  
@@ -10,6 +10,7 @@ import Navbar from './Components/Navbar'
 import Profile from './Components/Profile'
 import Count from './Components/Count'
 import Student from './Components/StudentManagement'
+import StudentList from './Components/StudentList'
 
 function App() {
   const [bgColor, setBgColor] = useState('white')
@@ -40,6 +41,7 @@ const [user, setUser] = useState({ name: 'John Doe', email: 'john.doe@example.co
       </UserContext.Provider> */}
       {/* <Count/> */}
       <Student/>
+      <StudentList/>
       </div>
     </div>
   )

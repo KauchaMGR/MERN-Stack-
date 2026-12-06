@@ -9,7 +9,7 @@ import { UserContext } from './Components/UserContext'
 import Navbar from './Components/Navbar'
 import Profile from './Components/Profile'
 import Count from './Components/Count'
-
+import Student from './Components/StudentManagement'
 
 function App() {
   const [bgColor, setBgColor] = useState('white')
@@ -38,7 +38,8 @@ const [user, setUser] = useState({ name: 'John Doe', email: 'john.doe@example.co
         <Navbar />
         <Profile /> 
       </UserContext.Provider> */}
-      <Count/>
+      {/* <Count/> */}
+      <Student/>
       </div>
     </div>
   )

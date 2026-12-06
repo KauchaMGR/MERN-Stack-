@@ -1,6 +1,8 @@
 // custom hook to fetch students data from an API
 import {useState, useEffect} from 'react'
 
+
+// this function will act as the custom hook to fetch students data from an API
 function useStudents() {
     const [students, setStudents] = useState([]);
     const [loading, setLoading] = useState(true);
@@ -29,4 +31,4 @@ useEffect(() => {
     return { students, loading, error };
 }
 
-export default useStudents;
+export default useStudents;// using export so  it can be impoerted in other components

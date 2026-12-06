@@ -1,9 +1,13 @@
 import React from 'react'
-import useStudents from './useStudents'
+import useStudents from './useStudents'// here we are importing the custom hook useStudents from the useStudents.jsx file to fetch students data from an API
 
 function StudentList() {
-  const {students, loading, error} = useStudents();
+  const {students, loading, error} = useStudents();// the custom hook was called here and the returned values are destructured into students, loading, and error variables
 
+
+
+
+  // and them just simply used the returned values to display the students data, loading state, and error state in the component's JSX.
   if (loading) {
     return <p>Loading students...</p>;
   }

@@ -8,6 +8,7 @@ import Weather from './Components/Weather'
 import { UserContext } from './Components/UserContext'  
 import Navbar from './Components/Navbar'
 import Profile from './Components/Profile'
+import Count from './Components/Count'
 
 
 function App() {
@@ -33,10 +34,11 @@ const [user, setUser] = useState({ name: 'John Doe', email: 'john.doe@example.co
         {/* <Hooks /> 
         <Weather />
         <Footer /> */}
-      <UserContext.Provider value={{ user, setUser }}>
+      {/* <UserContext.Provider value={{ user, setUser }}>
         <Navbar />
         <Profile /> 
-      </UserContext.Provider>
+      </UserContext.Provider> */}
+      <Count/>
       </div>
     </div>
   )

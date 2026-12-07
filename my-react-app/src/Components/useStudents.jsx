@@ -32,3 +32,5 @@ useEffect(() => {
 }
 
 export default useStudents;// using export so  it can be impoerted in other components
+
+//next we are going  for the useMemo and useCallback hooks to optimize the performance of our application by memoizing the students data and the function to fetch students data.

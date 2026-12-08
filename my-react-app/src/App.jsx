@@ -11,6 +11,10 @@ import Profile from './Components/Profile'
 import Count from './Components/Count'
 import Student from './Components/StudentManagement'
 import StudentList from './Components/StudentList'
+import { BrowserRouter as Router, Route, Routes } from 'react-router-dom'
+import Home from './Components/Home'
+import News from './Components/News'
+import Contact from './Components/Contact'  
 
 function App() {
   const [bgColor, setBgColor] = useState('white')
@@ -40,8 +44,23 @@ const [user, setUser] = useState({ name: 'John Doe', email: 'john.doe@example.co
         <Profile /> 
       </UserContext.Provider> */}
       {/* <Count/> */}
-      <Student/>
-      <StudentList/>
+      {/* <Student/>
+      <StudentList/> */}
+
+       <BrowserRouter>
+       <link to>home</link>
+        <link to="/news">News</link>
+        <link to="/contact">Contact</link>
+        
+
+        
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/news" element={<News />} />
+          <Route path="/contact" element={<Contact />} />
+        </Routes>
+       </BrowserRouter>
+      
       </div>
     </div>
   )

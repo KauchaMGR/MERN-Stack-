@@ -11,7 +11,7 @@ import Profile from './Components/Profile'
 import Count from './Components/Count'
 import Student from './Components/StudentManagement'
 import StudentList from './Components/StudentList'
-import { BrowserRouter as Router, Route, Routes } from 'react-router-dom'
+import { BrowserRouter as Router, Link, Route, Routes } from 'react-router'
 import Home from './Components/Home'
 import News from './Components/News'
 import Contact from './Components/Contact'  
@@ -47,10 +47,10 @@ const [user, setUser] = useState({ name: 'John Doe', email: 'john.doe@example.co
       {/* <Student/>
       <StudentList/> */}
 
-       <BrowserRouter>
-       <link to>home</link>
-        <link to="/news">News</link>
-        <link to="/contact">Contact</link>
+       <Router>
+       <Link to="/" className='bg-blue-500'>Home</Link>
+        <Link to="/news">News</Link>
+        <Link to="/contact">Contact</Link>
         
 
         
@@ -59,7 +59,7 @@ const [user, setUser] = useState({ name: 'John Doe', email: 'john.doe@example.co
           <Route path="/news" element={<News />} />
           <Route path="/contact" element={<Contact />} />
         </Routes>
-       </BrowserRouter>
+       </Router>
       
       </div>
     </div>

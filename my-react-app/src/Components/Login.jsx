@@ -1,5 +1,5 @@
 import React from 'react'
-import {useState} from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { useNavigate } from "react-router"
 
 
@@ -7,8 +7,23 @@ import { useNavigate } from "react-router"
 function Login() {
     const navigate = useNavigate();
     const [email, setEmail] = useState('');
+    const refInput = useRef(null);
     const [password, setPassword] = useState('');
 
+    useEffect(() => {
+        refInput.current?.focus();
+    }, []);
+
+    const handleSubmit = (event) => {
+        event.preventDefault();
+
+        if (email==='admin@123' && password==='admin') {
+            alert('Login successful!');
+            navigate('/'); // Redirect to the home page
+        } else {
+            alert('Invalid email or password');
+        }
+    };
 
 
 
@@ -21,6 +36,7 @@ function Login() {
                 type="email"
                 name="email"
                 value={email}
+                ref={refInput}
                 onChange={(e) => setEmail(e.target.value)}
             />
             <label>Password:</label>

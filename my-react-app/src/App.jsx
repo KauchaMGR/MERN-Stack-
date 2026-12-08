@@ -15,6 +15,7 @@ import { BrowserRouter as Router, Link, Route, Routes } from 'react-router'
 import Home from './Components/Home'
 import News from './Components/News'
 import Contact from './Components/Contact'  
+import Login from './Components/Login'
 
 function App() {
   const [bgColor, setBgColor] = useState('white')
@@ -51,6 +52,7 @@ const [user, setUser] = useState({ name: 'John Doe', email: 'john.doe@example.co
        <Link to="/" className='bg-blue-500'>Home</Link>
         <Link to="/news">News</Link>
         <Link to="/contact">Contact</Link>
+        <Link to="/login">Login</Link>
         
 
         
@@ -58,6 +60,7 @@ const [user, setUser] = useState({ name: 'John Doe', email: 'john.doe@example.co
           <Route path="/" element={<Home />} />
           <Route path="/news" element={<News />} />
           <Route path="/contact" element={<Contact />} />
+          <Route path="/login" element={<Login />} />
         </Routes>
        </Router>
       

@@ -23,6 +23,7 @@ function DashboardLayouts() {
       <hr />
 
       <main>
+        <h2>Dashboard Layout</h2>
         <Outlet />
       </main>
 

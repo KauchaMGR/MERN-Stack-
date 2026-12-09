@@ -57,11 +57,12 @@ const [user, setUser] = useState({ name: 'John Doe', email: 'john.doe@example.co
       <StudentList/> */}
 
       <Router>
-        <nav>
+        {/* <nav>
           <Link to="/">Home</Link>{" | "}
           <Link to="/news">News</Link>{" | "}
           <Link to="/contact">Contact</Link>{" | "}
           <Link to="/login">Login</Link>{" | "}
+
           <Link to="/students/123/John%20Doe">Student 1</Link>{" | "}
           <Link to="/students/1234/Jane%20Smith">Student 2</Link>{" | "}
           <Link to="/students/12345/Bob%20Johnson">Student 3</Link>
@@ -86,7 +87,39 @@ const [user, setUser] = useState({ name: 'John Doe', email: 'john.doe@example.co
             <Route path="attendance" element={<Attendance />} />
             <Route path="settings" element={<Settings />} />
           </Route>
-        </Routes>
+        </Routes> */}
+         <Routes>
+
+        <Route
+          path="/dashboard"
+          element={<DashboardLayout />}
+        >
+
+          <Route index element={<h2>Dashboard Overview</h2>} />
+
+          <Route
+            path="students"
+            element={<Students />}
+          />
+
+          <Route
+            path="faculty"
+            element={<Faculty />}
+          />
+
+          <Route
+            path="attendance"
+            element={<Attendance />}
+          />
+
+          <Route
+            path="settings"
+            element={<Settings />}
+          />
+
+        </Route>
+
+      </Routes>
       </Router>
       
       </div>

@@ -17,6 +17,12 @@ import News from './Components/News'
 import Contact from './Components/Contact'  
 import Login from './Components/Login'
 import StudentsDetails from './Components/StudentsDetails'
+import DashboardLayout from './Components/layouts/DashboardLayouts'
+import Dashboard from './Components/pages/Dashboards'
+import Students from './Components/pages/Students'
+import Faculty from './Components/pages/Faculty'
+import Attendance from './Components/pages/Attendence'
+import Settings from './Components/pages/Settings'
 
 
 function App() {
@@ -50,25 +56,38 @@ const [user, setUser] = useState({ name: 'John Doe', email: 'john.doe@example.co
       {/* <Student/>
       <StudentList/> */}
 
-       <Router>
-       <Link to="/" className='bg-blue-500'>Home</Link>
-        <Link to="/news">News</Link>
-        <Link to="/contact">Contact</Link>
-        <Link to="/login">Login</Link>
+      <Router>
+        <nav>
+          <Link to="/">Home</Link>{" | "}
+          <Link to="/news">News</Link>{" | "}
+          <Link to="/contact">Contact</Link>{" | "}
+          <Link to="/login">Login</Link>{" | "}
+          <Link to="/students/123/John%20Doe">Student 1</Link>{" | "}
+          <Link to="/students/1234/Jane%20Smith">Student 2</Link>{" | "}
+          <Link to="/students/12345/Bob%20Johnson">Student 3</Link>
+        </nav>
 
-      <Link to="/students/123/John Doe">Student 1</Link>
-      <Link to="/students/1234/Jane Smith">Student 2</Link>
-      <Link to="/students/12345/Bob Johnson">Student 3</Link>
-
-        
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/news" element={<News />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/login" element={<Login />} />
-          <Route path='/students/:id/:name' element={<StudentsDetails />} />
+          <Route path="/students/:id" element={<StudentsDetails />} />
+          <Route path="/students/:id/:name" element={<StudentsDetails />} />
+
+
+
+
+
+          <Route path="/dashboard" element={<DashboardLayout />}>
+            <Route index element={<Dashboard />} />
+            <Route path="students" element={<Students />} />
+            <Route path="faculty" element={<Faculty />} />
+            <Route path="attendance" element={<Attendance />} />
+            <Route path="settings" element={<Settings />} />
+          </Route>
         </Routes>
-       </Router>
+      </Router>
       
       </div>
     </div>

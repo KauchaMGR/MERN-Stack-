@@ -4,7 +4,7 @@ import { useNavigate } from "react-router-dom"
 
 
 
-function Login() {
+function Login({ setIsAuthenticated }) {
     const navigate = useNavigate();
     const [email, setEmail] = useState('');
     const refInput = useRef(null);
@@ -19,7 +19,8 @@ function Login() {
 
         if (email==='admin@123' && password==='admin') {
             alert('Login successful!');
-            navigate('/'); // Redirect to the home page
+            setIsAuthenticated(true);
+            navigate('/dashboard');
         } else {
             alert('Invalid email or password');
         }

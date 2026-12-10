@@ -23,9 +23,11 @@ import Students from './Components/pages/Students'
 import Faculty from './Components/pages/Faculty'
 import Attendance from './Components/pages/Attendence'
 import Settings from './Components/pages/Settings'
+import ProtectedRoute from './Components/ProtectedRoute'
 
 
 function App() {
+   const [isAuthenticated, setIsAuthenticated] = useState(false);
   const [bgColor, setBgColor] = useState('white')
 const [user, setUser] = useState({ name: 'John Doe', email: 'john.doe@example.com' }) 
   const changeBg = () => {
@@ -90,7 +92,7 @@ const [user, setUser] = useState({ name: 'John Doe', email: 'john.doe@example.co
         </Routes> */}
          <Routes>
 
-        <Route
+        {/* <Route
           path="/dashboard"
           element={<DashboardLayout />}
         >
@@ -117,7 +119,40 @@ const [user, setUser] = useState({ name: 'John Doe', email: 'john.doe@example.co
             element={<Settings />}
           />
 
+        </Route> */}
+
+        {/* Public route */}
+        <Route path="/login" element={<Login setIsAuthenticated={setIsAuthenticated} />} />
+
+        <Route
+          element={
+            <ProtectedRoute
+              isAuthenticated={isAuthenticated}
+            />
+          }
+        >
+
+          <Route
+            path="/dashboard"
+            element={<DashboardLayout />}
+          >
+
+            <Route index element={<Dashboard />} />
+
+            <Route
+              path="students"
+              element={<Students />}
+            />
+
+            <Route
+              path="faculty"
+              element={<Faculty />}
+            />
+
+          </Route>
+
         </Route>
+
 
       </Routes>
       </Router>

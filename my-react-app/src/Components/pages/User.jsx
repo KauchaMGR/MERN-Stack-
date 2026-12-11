@@ -96,6 +96,16 @@ function User() {
       method: 'DELETE'
     }
   )
+  //
+
+
+// axios is easy to use just add the url and the data to be sent 
+//const response = await axios.delete(
+//     'https://jsonplaceholder.typicode.com/posts/1'
+//   )
+
+//   console.log(response.status)
+
 
   console.log(response.status)
 }

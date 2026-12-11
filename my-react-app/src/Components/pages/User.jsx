@@ -1,10 +1,26 @@
 import React from 'react'
-import {useState,UseEffect} from "react";  
+import {useState,useEffect} from "react";  
 
 function User() {
+    const [users, setUsers] = useState([]);
+    useEffect(()=>{
+     fetch('https://jsonplaceholder.typicode.com/users')
+      .then(response => response.json())
+      .then(data => {
+        setUsers(data)
+      })
+
+    },[])
   return (
     <div>
-      
+      <h1>Users List</h1>
+
+      {users.map(user => (
+        <div key={user.id}>
+          <h3>{user.name}</h3>
+          <p>{user.email}</p>
+        </div>
+      ))}
     </div>
   )
 }

@@ -1,14 +1,22 @@
 import React from 'react'
 import {useState,useEffect} from "react";  
+import axios from 'axios'//usimg the axios library
 
 function User() {
     const [users, setUsers] = useState([]);
     useEffect(()=>{
-     fetch('https://jsonplaceholder.typicode.com/users')
-      .then(response => response.json())
-      .then(data => {
-        setUsers(data)
-      })
+        //With the fetch API, you can make a GET request to the endpoint and retrieve the data. Here's an example of how you can fetch the users from the API and update the state with the retrieved data: 
+    //  fetch('https://jsonplaceholder.typicode.com/users')
+    //   .then(response => response.json())
+    //   .then(data => {
+    //     setUsers(data)
+    axios.get('https://jsonplaceholder.typicode.com/users')
+  .then(response => {
+    console.log(response.data) // Log the response data to the console
+    setUsers(response.data) // Update the state with the retrieved data
+  })
+        
+    
 
     },[])
   return (

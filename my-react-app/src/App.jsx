@@ -9,7 +9,6 @@ import Dashboard from './Components/pages/Dashboards'
 import Students from './Components/pages/Students'
 import Faculty from './Components/pages/Faculty'
 import Attendance from './Components/pages/Attendence'
-import Card from './Components/Card'
 import Users from './Components/pages/User'
 
 function App() {

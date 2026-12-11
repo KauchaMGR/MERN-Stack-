@@ -9,6 +9,7 @@ import Dashboard from './Components/pages/Dashboards'
 import Students from './Components/pages/Students'
 import Faculty from './Components/pages/Faculty'
 import Attendance from './Components/pages/Attendence'
+import Card from './Components/Card'
 
 function App() {
 
@@ -16,7 +17,11 @@ function App() {
   const [isAuthenticated, setIsAuthenticated] = useState(false)
 
   return (
+    
     <Routes>
+      <Card>
+        <h1>Welcome to the MERN Stack Application</h1>
+      </Card>
 
       {/* Login route */}
       <Route

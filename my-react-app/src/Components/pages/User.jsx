@@ -88,11 +88,23 @@ function User() {
       setError('Unable to update the student.')
     }
   }
+  async function deleteStudent() {
+
+  const response = await fetch(
+    'https://jsonplaceholder.typicode.com/posts/1',
+    {
+      method: 'DELETE'
+    }
+  )
+
+  console.log(response.status)
+}
 
   return (
     <div>
       <button className="btn btn-primary" onClick={addStudents}>Add Student</button>
       <button onClick={updateStudent}>Update Student</button>
+      <button onClick={deleteStudent}>Delete</button>
       <h1>Users List</h1>
 
       {loading && <p>Loading users...</p>}

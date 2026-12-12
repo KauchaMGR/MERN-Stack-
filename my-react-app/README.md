@@ -39,4 +39,11 @@ aync : declares a function that eventually returns a promise
   ### local storage vs react state :
 - in react state the data stored can be refreshed out when we cahnge it  or close the browser, but in case of the local storage we can store the data no matter the state chages or the our browser is closed  or refreshed.
 
-- 
+#### Basic methods :
+- loacalStorage.getItem("key- attribute"): it retrives the data frome the localStorage.
+- localStorage.setItem('key','data'): the data is stored  under that given key .
+- localStorage.clear(): it clears all the data in the localStorage.
+
+- the data in the local storage are stored as the json string so we cannot directly retrive or post the data thats why we need some methods to match the format.
+ - jSON.Stringify(): it convets the js onject to a string such that it matches the format of the local storage, ans is used when we save the data in  the local storage
+ - JSON.parse(): it converts  back the JSON strings in to js object ie used while fetching data from  the local storage

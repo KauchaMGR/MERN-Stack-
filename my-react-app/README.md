@@ -14,3 +14,19 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the Oxlint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+
+
+## async and await 
+aync : declares a function that eventually returns a promise 
+ - promise: is an object that  represents a result of an eventually happening events \
+ - await : it waits for the promises to settle before running to the next js operations. aslo it  dose not freeze the browser entirely instead it pauses the execution of the async operration while at that  mean time other js operations can be executed.
+
+ ## laoding , error state:
+ -loading : this state  is used to display that some define actions are  being processed for eg : fetching the data from the api, 
+ -error: while this state can be used to  display the errors occored during the execution when it fails : with proper reasons :
+
+ ## try , catch and finaally block:
+ -In try block we write the codes that can producce an error , 
+ -In catch block we define code such that it displays the thrown eror  by the catch block,
+
+ - in case of finally block : we define or generaaly add the laoding state false as it is the final state of code.

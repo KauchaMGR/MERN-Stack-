@@ -26,7 +26,7 @@ function App() {
       <Route
         path="/login"
         element={
-          <Login setIsAuthenticated={setIsAuthenticated} />
+          <Login  />
         }
       />
 

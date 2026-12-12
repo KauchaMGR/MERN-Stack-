@@ -49,4 +49,8 @@ aync : declares a function that eventually returns a promise
  - JSON.parse(): it converts  back the JSON strings in to js object ie used while fetching data from  the local storage
 
 - Though it acts as the storage  but  it cannot used as the data base , we should not add or  store the sensitive crendentials data to the local storage 
- 
+
+
+### Enviromental variable
+- we create a file name .env where we put the all the connections port oe we can say that consfigurations values , 
+the main purpose of creating is that we use these consfigurations data at multiple compoenets in  the preoject while they  gets changes afetr the project is in production and now manually chaning them in each and every file can be some headache so by creating somme variables that start with VITE_ in react we can  eaSily manipulate them .

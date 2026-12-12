@@ -47,3 +47,6 @@ aync : declares a function that eventually returns a promise
 - the data in the local storage are stored as the json string so we cannot directly retrive or post the data thats why we need some methods to match the format.
  - jSON.Stringify(): it convets the js onject to a string such that it matches the format of the local storage, ans is used when we save the data in  the local storage
  - JSON.parse(): it converts  back the JSON strings in to js object ie used while fetching data from  the local storage
+
+- Though it acts as the storage  but  it cannot used as the data base , we should not add or  store the sensitive crendentials data to the local storage 
+ 

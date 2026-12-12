@@ -22,11 +22,21 @@ aync : declares a function that eventually returns a promise
  - await : it waits for the promises to settle before running to the next js operations. aslo it  dose not freeze the browser entirely instead it pauses the execution of the async operration while at that  mean time other js operations can be executed.
 
  ## laoding , error state:
- -loading : this state  is used to display that some define actions are  being processed for eg : fetching the data from the api, 
- -error: while this state can be used to  display the errors occored during the execution when it fails : with proper reasons :
+ - loading : this state  is used to display that some define actions are  being processed for eg : fetching the data from the api, 
+ - error: while this state can be used to  display the errors occored during the execution when it fails : with proper reasons :
 
  ## try , catch and finaally block:
- -In try block we write the codes that can producce an error , 
- -In catch block we define code such that it displays the thrown eror  by the catch block,
+ - In try block we write the codes that can producce an error , 
+
+ - In catch block we define code such that it displays the thrown eror  by the catch block,
 
  - in case of finally block : we define or generaaly add the laoding state false as it is the final state of code.
+
+  ## Local storage and the Enviromental variable:
+  - local storage: its a browsers feature that allows us to store the in formations in the users computer:
+  - Enviromental variables: is used  to store the configirations values such as  backemd api urls.
+  
+  ### local storage vs react state :
+- in react state the data stored can be refreshed out when we cahnge it  or close the browser, but in case of the local storage we can store the data no matter the state chages or the our browser is closed  or refreshed.
+
+- 

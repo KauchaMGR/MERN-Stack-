@@ -8,7 +8,7 @@ function News() {
   <div>Product 2</div>
   <div>Product 3</div>
 </div> */}
-<h1 className='text-yellow-50 text-3xl font-bold text-right bg-red-100'>hello</h1>
+<h1 className='text-yellow-100 text-5xl font-bold text-center w-full h-full border-4 border-red-300 rounded-full bg-red-200 m-50 p-40'>HEHe</h1>
     </div>
   )
 }

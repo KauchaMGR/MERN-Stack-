@@ -54,3 +54,13 @@ aync : declares a function that eventually returns a promise
 ### Enviromental variable
 - we create a file name .env where we put the all the connections port oe we can say that consfigurations values , 
 the main purpose of creating is that we use these consfigurations data at multiple compoenets in  the preoject while they  gets changes afetr the project is in production and now manually chaning them in each and every file can be some headache so by creating somme variables that start with VITE_ in react we can  eaSily manipulate them .
+
+
+## Tailwind CSS
+- text-red-500: red color text
+- text-3xl: text weight 
+- px py : padding at x and y
+- mt mb m : margins adding
+- bg-red-500: reg  bg color with the 500 opacity
+- rounded-lg-md-full : rounded border
+- 

@@ -69,3 +69,10 @@ the main purpose of creating is that we use these consfigurations data at multip
 - justify-start,-center,-end: aligns the items in main axis and the jsutify-between helps to add the equal gap betn elements
 - item-start,-center,-end: these are aslo same jsut it does in the vertical axis.  means in cross axis,
 - gap allows to add the gap betn elements: like gap-4 etc
+
+
+### grid css
+- it is used to align items in the grid 
+- grid grid-cols-2: create 2 coln in the grid 
+- grid-rows-3: creates 3 rows in the grid
+- insdie the grid layouts we can set the boxes such that : an item can span to the other columns : ie col-sapn- 3: means can span upto 3 col

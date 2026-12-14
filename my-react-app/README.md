@@ -78,3 +78,18 @@ the main purpose of creating is that we use these consfigurations data at multip
 - insdie the grid layouts we can set the boxes such that : an item can span to the other columns : ie col-sapn- 3: means can span upto 3 cols 
 
 - responsive layout using the grid ie: grid grid-col-1 sm:grid-col-2 lg:grid-col-3 // this lets the layout to cahange according to the screen size ie mobile , laptop , tablets etc
+
+## Positioning  classes
+- Absolute
+- Relative
+- fixed
+- static
+- sticky
+
+### some position offset
+- top-0
+- top-4
+- button-4, right-4 . left-4: here 1 number represents the  4 px
+- inset-0: all four sides 0
+
+to  implement this position fixnig : we  have to  make the parent relative and the children absolute.

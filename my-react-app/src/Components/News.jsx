@@ -38,7 +38,7 @@ function News() {
 
       </nav>
   {/* //responsive grid */}
-      <div className='grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4'> //responsive grid
+      <div className='grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4'> 
         <div className='col-span-2 bg-red-500  p-5 m-5 '>Box 1</div>
         <div className='bg-red-500  p-5 m-5 '>Box 2</div>
         <div className='bg-red-500  p-5 m-5 w-15'>Box 3</div>
@@ -50,6 +50,20 @@ function News() {
         <div className='bg-red-500  p-5 m-5 w-15'>Box 5</div>
         <div className='bg-red-500  p-5 m-5 w-15'>Box 6</div>
       </div>
+
+      <div className="relative w-fit">
+      <button className="text-3xl">
+        🛒
+      </button>
+
+      <span className="absolute -top-4 -right-2
+                       bg-red-500 text-white
+                       rounded-full text-xs
+                       w-5 h-5 flex items-center
+                       justify-center">
+        3
+      </span>
+    </div>
     </div>
   )
 }

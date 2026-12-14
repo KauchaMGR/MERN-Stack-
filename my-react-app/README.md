@@ -75,4 +75,4 @@ the main purpose of creating is that we use these consfigurations data at multip
 - it is used to align items in the grid 
 - grid grid-cols-2: create 2 coln in the grid 
 - grid-rows-3: creates 3 rows in the grid
-- insdie the grid layouts we can set the boxes such that : an item can span to the other columns : ie col-sapn- 3: means can span upto 3 col
+- insdie the grid layouts we can set the boxes such that : an item can span to the other columns : ie col-sapn- 3: means can span upto 3 cols 

@@ -14,13 +14,8 @@ function News() {
   <p className='text-blue-200'>React Developer learner</p></div>
 
 </div> */}
-
-      <div className='flex flex-1 flex-col  items-center'>
-        <div className='bg-red-500  p-5 m-5 w-15'>one </div>
-        <div className='bg-red-500 p-5 m-5 w-15 '>two</div>
-        <div className='bg-red-500 p-5 m-5 w-15'>three</div>
-      </div>
-      <nav className="flex justify-between items-center p-4 bg-gray-900">
+     <nav className="flex 
+      sticky top-0 z-50 justify-between items-center p-4 bg-gray-900">
 
         <h1 className="text-xl font-bold text-white">
           MyWebsite
@@ -37,8 +32,14 @@ function News() {
         </button>
 
       </nav>
-  {/* //responsive grid */}
-      <div className='grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4'> 
+      <div className='flex sticky z-30 flex-1 flex-col  items-center'>
+        <div className='bg-red-500  p-5 m-5 w-15'>one </div>
+        <div className='bg-red-500 p-5 m-5 w-15 '>two</div>
+        <div className='bg-red-500 p-5 m-5 w-15'>three</div>
+      </div>
+ 
+      {/* //responsive grid */}
+      <div className='grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4'>
         <div className='col-span-2 bg-red-500  p-5 m-5 '>Box 1</div>
         <div className='bg-red-500  p-5 m-5 '>Box 2</div>
         <div className='bg-red-500  p-5 m-5 w-15'>Box 3</div>
@@ -52,18 +53,50 @@ function News() {
       </div>
 
       <div className="relative w-fit">
-      <button className="text-3xl">
-        🛒
-      </button>
+        <button className="text-3xl">
+          🛒
+        </button>
 
-      <span className="absolute -top-4 -right-2
+        <span className="absolute -top-4 -right-2
                        bg-red-500 text-white
                        rounded-full text-xs
                        w-5 h-5 flex items-center
                        justify-center">
-        3
-      </span>
-    </div>
+          3
+        </span>
+      </div>
+
+
+ {/* fixed butun that always stays in the fixed position */}
+  <button className="
+  fixed bottom-5 right-5
+  bg-blue-600 text-white
+  px-5 py-3 rounded-full
+  shadow-lg
+">
+        Contact Us
+      </button>
+{/* transitions */}
+      <button className="
+  bg-blue-600
+  hover:bg-blue-800
+  text-white
+  px-5 py-3
+  rounded-lg
+  transition-colors
+  duration-500
+">
+  Smooth Button
+</button>
+<div className="
+  hover:scale-105
+  hover:shadow-lg
+  transition-all
+  duration-300
+  ease-in-out
+">
+  Product Card
+</div>
     </div>
   )
 }

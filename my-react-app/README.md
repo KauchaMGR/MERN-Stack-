@@ -93,3 +93,20 @@ the main purpose of creating is that we use these consfigurations data at multip
 - inset-0: all four sides 0
 
 to  implement this position fixnig : we  have to  make the parent relative and the children absolute.
+### z index :
+ it represents or determine  which element in stack appears above another, ie higher value of the z- index comes at the top, eg : z-50 , z-30 etc.
+
+## Tailwind css v4 break down
+- sm: (640px) large mobile
+- md: (768px)  tablets
+- lg: (1024px) laptop
+- xl: (1280px) Desktop
+- 2Xl: (1536px) large desktops
+
+hidden attribute helps to hide the elements
+
+## interactive styles in css
+- Hover EFFects: hover: bg-red-500 (while hover)
+- Focus Effects: focus:outline-none,ring-2,bordee-red-500 etc it works in the input feilds
+- Active Effects: active: and some css , works when some activity like pressing or clicking happens in the elemets
+- disabled effects: some  times the  buttions must be disable like  while submiting the froms eg disabled:opacity:50  etc

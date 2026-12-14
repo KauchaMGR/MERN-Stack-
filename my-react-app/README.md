@@ -63,4 +63,9 @@ the main purpose of creating is that we use these consfigurations data at multip
 - mt mb m : margins adding
 - bg-red-500: reg  bg color with the 500 opacity
 - rounded-lg-md-full : rounded border
-- 
+
+### flex properties
+- flex flex-row: align the items in row and aslo that col inverse
+- justify-start,-center,-end: aligns the items in main axis and the jsutify-between helps to add the equal gap betn elements
+- item-start,-center,-end: these are aslo same jsut it does in the vertical axis.  means in cross axis,
+- gap allows to add the gap betn elements: like gap-4 etc

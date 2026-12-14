@@ -37,8 +37,8 @@ function News() {
         </button>
 
       </nav>
-
-      <div className='grid  grid-cols-3'>
+  {/* //responsive grid */}
+      <div className='grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4'> //responsive grid
         <div className='col-span-2 bg-red-500  p-5 m-5 '>Box 1</div>
         <div className='bg-red-500  p-5 m-5 '>Box 2</div>
         <div className='bg-red-500  p-5 m-5 w-15'>Box 3</div>
